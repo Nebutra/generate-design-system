@@ -1,0 +1,4 @@
+interface:
+  display_name: "Generate Design System"
+  short_description: "Create complete project-specific design systems"
+  default_prompt: "Use $generate-design-system to research this project and deliver a complete, production-ready design system tailored to its users and implementation stack."

@@ -1,0 +1,23 @@
+name: validate
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  skill:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile tools
+        run: python -m py_compile scripts/*.py
+      - name: Test tools
+        run: python -m unittest discover -s tests -v
+      - name: Scan repository
+        run: python scripts/scan_design_context.py . --output /tmp/design-context.json
