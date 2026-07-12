@@ -11,7 +11,7 @@
 [![Python](https://img.shields.io/badge/tools-Python%203%20stdlib-344144?style=flat-square)](scripts/)
 [![License](https://img.shields.io/badge/license-MIT-68D2A3?style=flat-square)](LICENSE)
 
-[English](README.md) · **简体中文**
+[English](README.md) · **简体中文** · [日本語](README.ja.md)
 
 </div>
 

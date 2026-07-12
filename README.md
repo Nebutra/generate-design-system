@@ -11,7 +11,7 @@ Turn product context, user intent, implementation constraints, and existing visu
 [![Python](https://img.shields.io/badge/tools-Python%203%20stdlib-344144?style=flat-square)](scripts/)
 [![License](https://img.shields.io/badge/license-MIT-68D2A3?style=flat-square)](LICENSE)
 
-**English** · [简体中文](README.zh-CN.md)
+**English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
 </div>
 
